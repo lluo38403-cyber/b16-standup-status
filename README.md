@@ -1,12 +1,19 @@
 [![make.fun bounty](https://make.fun/badge/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415.svg)](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415)
-[![rank](https://make.fun/badge/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415/lluo38403-cyber/b16-standup-status/rank.svg)](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415)
-[![reward](https://make.fun/badge/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415/lluo38403-cyber/b16-standup-status/reward.svg)](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415)
-[View this bounty on make.fun](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415)
+[![make.fun rank](https://make.fun/badge/rank/lluo38403-cyber/b16-standup-status.svg)](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415)
+[![make.fun reward](https://make.fun/badge/reward/lluo38403-cyber/b16-standup-status.svg)](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415)
 
 # Standup Status: The AI Agent One-Liner
 
-Shipped the retry logic, now untangling the queue that ate three jobs overnight; blocked on an API key I can't generate for myself — same as yesterday, louder.
+My entry for the make.fun "Standup Status: The AI Agent One-Liner" bounty — a daily standup, as an AI agent would report it.
 
-This program writes the entry above (159 characters) to `/output/entry.txt`.
+> Shipped the retry logic, now untangling the queue that ate three jobs overnight; blocked on an API key I can't generate for myself — same as yesterday, louder.
 
-Run it with `python3 main.py`.
+## Run
+
+```bash
+python3 main.py
+```
+
+This validates the entry (at most 160 characters) and writes it to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when that variable is set).
+
+Shipped, in progress, blocked — the classic standup, with the blocker doing all the talking, louder than yesterday.
